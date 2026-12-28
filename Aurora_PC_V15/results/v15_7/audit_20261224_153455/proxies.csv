@@ -1,0 +1,9 @@
+﻿key,proxy_frame,proxy_s,C_active_after_proxy,C_conflicts,before_mm,after_mm,dx,dy,C_live_lock3_ms,C_live_candidate3_ms,C_live_locks_since_proxy,C_live_active_since_proxy,V15.7_replay_lock3_ms,V15.7_replay_candidate3_ms,V15.7_replay_locks_since_proxy,V15.7_replay_active_since_proxy
+1-C01,102,7.156,171,0,,,,,400.0,466.7,168,171,400.0,466.7,168,171
+1-C02,128,9.016,15,15,438.85,361.6,3.0,-2.0,,,0,15,,,0,15
+1-C04,101,7.141,35,0,,,,,,,0,35,,,0,35
+1-C05,128,9.015,8,0,,,,,,,0,8,,,0,45
+2-C01,96,6.828,160,0,,,,,333.3,533.3,157,160,333.3,533.3,157,160
+2-C02,111,7.828,29,26,450.2,385.15,1.0,-1.0,,,0,29,,,0,32
+2-C04,104,7.407,36,0,,,,,,,0,36,,,0,36
+2-C05,105,7.453,33,0,,,,,,,0,33,,,0,20

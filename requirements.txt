@@ -1,0 +1,5 @@
+# Windows x64 / Python 3.12. Tkinter is supplied with the Python installer.
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==11.3.0
+scipy==1.15.3

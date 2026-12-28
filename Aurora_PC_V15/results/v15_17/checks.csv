@@ -1,0 +1,17 @@
+﻿test,result
+causal_warmup,10
+missing_z,aligned_gray_depth_required
+sparse_click,invalid_click_depth
+flat,weak_texture
+tiny,invalid_box
+outside,outside
+wall,unbounded_surface
+edge,mixed_depth
+two_objects,multiple_objects
+time_gap,RESELECT
+duplicate_timestamp,rejected
+no_preview_target,RESELECT
+no_reselection,frozen
+invalid_click_-4,invalid_click_depth
+invalid_click_0,invalid_click_depth
+invalid_click_4,invalid_click_depth

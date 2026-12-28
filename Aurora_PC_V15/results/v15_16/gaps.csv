@@ -1,0 +1,7 @@
+﻿case,start,last,restored,seconds,reason,frames,new_lock,flow_points,median_px,max_px
+F04,86,120,121,2.533,appearance,35,35,9,0.62,0.97
+F04,183,187,188,0.333,appearance,5,5,11,1.42,1.52
+F06,124,131,132,0.533,depth_conflict,8,8,15,0.54,0.64
+F06,134,145,146,0.867,depth_conflict,12,12,10,0.95,1.52
+F07,190,208,209,1.333,appearance,19,19,19,1.19,1.76
+F11,175,181,182,0.467,appearance,7,7,10,0.45,1.02
